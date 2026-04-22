@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science Fact</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div class="min-h-screen bg-slate-900 flex items-center justify-center p-4 font-sans">
+  
+  <div class="bg-slate-800 rounded-2xl border border-slate-700 p-8 max-w-lg w-full shadow-2xl shadow-emerald-900/20">
+    
+    <header class="mb-8 text-center">
+      <h2 class="text-2xl font-black text-emerald-400 tracking-wider mb-2">BIO-DATA FETCHER</h2>
+      <p class="text-slate-400 text-sm">Live REST API Integration via Wikipedia</p>
+    </header>
+
+    <div class="space-y-4 mb-8">
+      <div>
+        <label class="block text-slate-400 text-sm font-semibold mb-2">Live Database Search:</label>
+        <input type="text" id="searchInput" placeholder="Search a topic (e.g., Enzyme, Fungi, DNA)..." 
+               class="w-full bg-slate-900 border border-slate-700 text-white rounded-lg p-4 focus:outline-none focus:border-emerald-500 transition shadow-inner">
+      </div>
+    </div>
+
+    <div class="bg-slate-900 rounded-xl p-6 border-2 border-dashed border-slate-700 min-h-[150px] flex items-center justify-center">
+      <p id="dataDisplay" class="text-slate-300 text-center text-sm leading-relaxed">
+        Start typing a topic to fetch data from the live server.
+      </p>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

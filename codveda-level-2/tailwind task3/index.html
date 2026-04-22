@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>codveda task 3</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div class="min-h-screen bg-slate-900 text-slate-100 flex font-sans">
+  
+  <aside class="w-64 bg-slate-800 border-r border-slate-700 hidden md:flex flex-col">
+    <div class="p-6 border-b border-slate-700">
+      <h1 class="text-2xl font-black text-emerald-400 tracking-wider">BIODASH</h1>
+      <p class="text-sm text-slate-400">Lab Portal Access</p>
+    </div>
+    <nav class="flex-1 p-4 space-y-2">
+      <a href="#" class="block px-4 py-3 bg-emerald-900/30 text-emerald-400 rounded-lg border border-emerald-800/50 font-medium">Active Cultures</a>
+      <a href="#" class="block px-4 py-3 text-slate-400 hover:bg-slate-700 hover:text-white rounded-lg transition">Equipment Status</a>
+      <a href="#" class="block px-4 py-3 text-slate-400 hover:bg-slate-700 hover:text-white rounded-lg transition">Data Export</a>
+    </nav>
+    <div class="p-6 border-t border-slate-700">
+      <p class="text-sm text-slate-400">Researcher: <span class="text-white font-semibold">K.Marcel B.sc</span></p>
+    </div>
+  </aside>
+
+  <main class="flex-1 p-6 md:p-10 overflow-y-auto">
+    <header class="mb-10">
+      <h2 class="text-3xl font-bold mb-2">Bioremediation Tracking</h2>
+      <p class="text-slate-400">Real-time data for spent oil & kerosene degradation.</p>
+    </header>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+      
+      <div class="bg-slate-800 rounded-2xl p-6 border border-slate-700">
+        <h3 class="text-slate-400 text-sm font-semibold uppercase tracking-wider mb-2">Incubation Temp</h3>
+        <p class="text-4xl font-bold text-white mb-2">28.5°C</p>
+        <p class="text-emerald-400 text-sm font-medium">↑ Optimal Range</p>
+      </div>
+
+      <div class="bg-slate-800 rounded-2xl p-6 border border-slate-700">
+        <h3 class="text-slate-400 text-sm font-semibold uppercase tracking-wider mb-2">Mineral Salt Medium pH</h3>
+        <p class="text-4xl font-bold text-white mb-2">6.2</p>
+        <p class="text-slate-400 text-sm font-medium">Stable for 48 hrs</p>
+      </div>
+
+      <div class="bg-slate-800 rounded-2xl p-6 border border-emerald-500/50 shadow-lg shadow-emerald-900/20 relative overflow-hidden">
+        <h3 class="text-emerald-400 text-sm font-bold uppercase tracking-wider mb-2">Fungal Growth Rate</h3>
+        <p class="text-4xl font-bold text-white mb-4">14.2 <span class="text-lg text-slate-400 font-normal">mm/day</span></p>
+        <div class="w-full bg-slate-900 rounded-full h-2">
+          <div class="bg-emerald-400 h-2 rounded-full" style="width: 75%"></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="bg-slate-800 rounded-2xl border border-slate-700 p-6">
+      <div class="flex justify-between items-center mb-6">
+        <h3 class="text-xl font-bold">Active Subcultures</h3>
+        <button class="px-5 py-2 bg-emerald-600 hover:bg-emerald-500 rounded-lg text-white text-sm font-semibold transition">Log New Sample</button>
+      </div>
+      <div class="bg-slate-900 rounded-xl p-8 border-2 border-dashed border-slate-700 text-center">
+        <p class="text-slate-400">Data visualization charts will render here.</p>
+      </div>
+    </div>
+  </main>
+</div>
+</body>
+</html>

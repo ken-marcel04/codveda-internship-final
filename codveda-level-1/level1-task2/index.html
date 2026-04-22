@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration | Interactive Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Register</h2>
+        <form id="registrationForm">
+            <div class="input-group">
+                <label for="username">Fullname:</label>
+                <input type="text" id="username" name="username"  placeholder="enter your name">
+               <small class="error-text" id="name-error"></small>
+            </div>
+            <div class="input-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="enter your email">
+                <small class="error-text" id="email-error"></small>
+            </div>
+            <div class="input-group">
+                <label for="number">Phone:</label>
+                <input type="number" id="number" name="number" placeholder="enter your phone number">
+                <small class="error-text" id="number-error"></small>
+            </div>
+            <div class="input-group">
+                <label for="confirmPassword">Password:</label>
+                <input type="password" id="Password" name="Password" placeholder="your password">
+                <small class="error-text" id="password-error"></small>
+            </div>
+            <button type="submit">Register</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
